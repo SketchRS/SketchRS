@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in SketchRS is broken or behaving unexpectedly
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: |
+        1. Open a new scratch
+        2. Press ⌘R
+        3. Expected the program to run, but …
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: SketchRS version
+      description: Shown in the About window / the DMG file name
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "e.g. macOS 15.5 (Apple Silicon)"
+    validations:
+      required: true
+  - type: input
+    id: rust-version
+    attributes:
+      label: Rust toolchain
+      description: Output of `rustc --version`, if relevant
+      placeholder: "rustc 1.97.0"
+  - type: textarea
+    id: setup-state
+    attributes:
+      label: Status bar / setup screen state
+      description: >
+        If the issue involves running code or rust-analyzer, what does the
+        status bar say (e.g. "rust-analyzer: ready", "missing: rust-src")?
+        Did the first-run setup screen show anything red?
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, output, or screenshots
+      description: Paste any error output from the Output pane, or attach screenshots.

@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an idea or improvement for SketchRS
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the friction or missing capability, not just the solution.
+      placeholder: "When I …, I have to …, which is annoying because …"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Workarounds or alternatives you've considered
+  - type: markdown
+    attributes:
+      value: >
+        Note: SketchRS aims to stay a fast, lean scratchpad — features are
+        weighed against keeping the app simple and quick.
